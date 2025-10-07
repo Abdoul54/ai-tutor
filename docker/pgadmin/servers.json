@@ -1,0 +1,14 @@
+{
+    "Servers": {
+        "1": {
+            "Name": "Laravel PostgreSQL",
+            "Group": "Servers",
+            "Host": "pgsql",
+            "Port": 5432,
+            "MaintenanceDB": "postgres",
+            "Username": "sail",
+            "SSLMode": "prefer",
+            "PassFile": "/tmp/pgpassfile"
+        }
+    }
+}
